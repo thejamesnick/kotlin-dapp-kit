@@ -1,0 +1,10 @@
+# Copy to local.properties. That file is git-ignored: never commit it.
+sdk.dir=/path/to/Android/sdk
+# Mainnet stays off until you add your own RPC. Anything put in an app can be dug out of it.
+# mainnet.rpcUrl=https://your-provider/...
+# dapp.website=https://your-site.com
+# Written by tools/make-keystore.sh:
+# store.file=
+# store.password=
+# key.alias=
+# key.password=
